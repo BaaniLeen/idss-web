@@ -34,3 +34,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Markdown except README (local notes / exam writeups stay untracked)
+*.md
+!**/README.md
+!**/readme.md
